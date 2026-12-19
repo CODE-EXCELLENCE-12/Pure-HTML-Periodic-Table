@@ -4,7 +4,7 @@ A vibrant, structured Periodic Table built purely using **HTML table elements, t
 
 ## Live Demo
 
-* **View Live Project:** [https://code-excellence.github.io/Pure-HTML-Periodic-Table/](https://code-excellence.github.io/Pure-HTML-Periodic-Table/)
+* **View Live Project:** [https://code-excellence-12.github.io/Pure-HTML-Periodic-Table/](https://code-excellence-12.github.io/Pure-HTML-Periodic-Table/)
 
 ## Philosophy & Creative Vision
 
